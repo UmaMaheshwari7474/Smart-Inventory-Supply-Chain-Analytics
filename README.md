@@ -45,6 +45,19 @@ The datasets contain simulated operational records.
 ## Power BI Dashboard
 
 The dashboard contains four analytical pages:
+## Dashboard Previews
+
+### Executive Overview
+![Executive Overview](reports/executive_overview.png)
+
+### Inventory Analysis
+![Inventory Analysis](reports/inventory_analysis.png)
+
+### Sales Analysis
+![Sales Analysis](reports/sales_analysis.png)
+
+### Supplier Performance
+![Supplier Performance](reports/supplier_performance.png)
 
 ### 1. Executive Overview
 - Total Revenue
