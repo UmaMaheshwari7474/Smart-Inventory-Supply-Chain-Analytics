@@ -1,0 +1,51 @@
+﻿Supplier_ID,Supplier_Name,Product_ID,Delivery_Date,Delivery_Status
+501,Supplier_1,135,16-03-2026,Delayed
+502,Supplier_2,113,04-08-2026,On Time
+503,Supplier_3,147,22-07-2026,Delayed
+504,Supplier_4,134,11-07-2026,On Time
+505,Supplier_5,111,06-09-2026,On Time
+506,Supplier_6,136,30-08-2026,On Time
+507,Supplier_7,117,28-06-2026,Delayed
+508,Supplier_8,135,07-08-2026,On Time
+509,Supplier_9,118,23-03-2026,On Time
+510,Supplier_10,140,02-04-2026,Delayed
+511,Supplier_11,122,24-06-2026,Delayed
+512,Supplier_12,124,27-08-2026,On Time
+513,Supplier_13,119,17-09-2026,Delayed
+514,Supplier_14,137,12-06-2026,Delayed
+515,Supplier_15,139,17-02-2026,On Time
+516,Supplier_16,121,25-11-2026,On Time
+517,Supplier_17,108,24-11-2026,On Time
+518,Supplier_18,128,26-04-2026,On Time
+519,Supplier_19,105,13-08-2026,On Time
+520,Supplier_20,117,24-11-2026,On Time
+521,Supplier_21,137,27-05-2026,On Time
+522,Supplier_22,136,04-03-2026,On Time
+523,Supplier_23,119,21-10-2026,On Time
+524,Supplier_24,127,19-11-2026,Delayed
+525,Supplier_25,134,21-11-2026,Delayed
+526,Supplier_26,111,13-01-2026,On Time
+527,Supplier_27,145,08-07-2026,Delayed
+528,Supplier_28,147,14-10-2026,On Time
+529,Supplier_29,112,27-07-2026,On Time
+530,Supplier_30,121,24-04-2026,On Time
+531,Supplier_31,111,22-01-2026,On Time
+532,Supplier_32,139,02-08-2026,Delayed
+533,Supplier_33,128,20-06-2026,On Time
+534,Supplier_34,105,19-11-2026,On Time
+535,Supplier_35,117,23-02-2026,On Time
+536,Supplier_36,120,25-10-2026,On Time
+537,Supplier_37,141,16-11-2026,On Time
+538,Supplier_38,146,06-05-2026,On Time
+539,Supplier_39,112,04-10-2026,On Time
+540,Supplier_40,106,23-07-2026,Delayed
+541,Supplier_41,117,13-07-2026,Delayed
+542,Supplier_42,119,18-06-2026,On Time
+543,Supplier_43,126,01-06-2026,Delayed
+544,Supplier_44,148,04-02-2026,On Time
+545,Supplier_45,144,03-07-2026,On Time
+546,Supplier_46,144,13-10-2026,On Time
+547,Supplier_47,132,26-02-2026,On Time
+548,Supplier_48,106,10-08-2026,Delayed
+549,Supplier_49,136,30-10-2026,On Time
+550,Supplier_50,138,12-06-2026,On Time
